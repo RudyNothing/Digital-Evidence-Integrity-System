@@ -1,0 +1,6 @@
+target/
+.idea/
+.vscode/
+*.iml
+# Ignore all application data and user-generated files
+/data/
